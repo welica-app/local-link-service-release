@@ -1,0 +1,8 @@
+Checked commit:
+Earlier commit:
+Commands:
+What happened in the earlier stats test:
+What happened after the fix:
+Restart evidence:
+One remaining limit:
+Local demo recommendation:

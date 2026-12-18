@@ -1,0 +1,14 @@
+{
+  "fixtureLinks": [
+    {"code": "map", "target": "https://example.invalid/maps", "redirects": 0},
+    {"code": "menu", "target": "https://example.invalid/menu", "redirects": 0}
+  ],
+  "duplicateTarget": "https://example.invalid/another",
+  "fixedMinutes": [240, 241],
+  "clientLabels": ["sana", "noa", "imran"],
+  "perClientPerMinute": 5,
+  "restart": {
+    "minute240SanaCodes": ["map", "map", "map", "menu", "menu", "map"],
+    "minute241SanaCode": "map"
+  }
+}

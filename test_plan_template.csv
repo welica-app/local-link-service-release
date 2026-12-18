@@ -1,0 +1,2 @@
+case,input,expected_response,expected_saved_rows,actual_response,actual_saved_rows,decision
+Example from a desk counter,Close one open desk,The desk is closed,One desk row changed and the count fell by one,The desk is closed,One desk row changed and the count fell by one,The reply and records agree
